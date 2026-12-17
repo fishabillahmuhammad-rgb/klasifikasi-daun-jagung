@@ -91,5 +91,6 @@ Mendukung SDG 2 (Tanpa Kelaparan). Tidak ada data pribadi; sistem adalah alat ba
 
 Claude (Anthropic) dipakai untuk membantu menulis skrip, templat spreadsheet, aplikasi Streamlit, draf awal paper, dan mencari rujukan. Angka dalam paper berasal dari menjalankan skrip di repositori ini, dan rujukan diperiksa pada halaman penerbit atau indeks.
 #   k l a s i f i k a s i - d a u n - j a g u n g 
+Aplikasi untuk demo klik link ini > https://klasifikasi-daun-jagung-ney79e8edzv8nq8n5etwsp.streamlit.app/
  
  
